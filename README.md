@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:020617,45:111827,100:14532d&text=JIMMY&fontColor=e5e7eb&fontSize=54&animation=fadeIn&desc=Full-stack%20Engineer%20/%20Backend%20Developer%20/%20Automation%20Developer&descAlignY=67&descSize=15" alt="Jimmy" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:0d1117,45:451a1a,100:b91c1c&text=JIMMY&fontColor=ffffff&fontSize=54&animation=fadeIn&desc=Full-stack%20Engineer%20/%20Backend%20Developer%20/%20Automation%20Developer&descAlignY=67&descSize=15" alt="Jimmy" />
 
 <p>
-  <img src="https://img.shields.io/badge/Mode-Full%20Stack%20Builder-A78BFA?style=for-the-badge&labelColor=020617" alt="Full Stack Builder" />
+  <img src="https://img.shields.io/badge/Mode-Full%20Stack%20Builder-DC2626?style=for-the-badge&labelColor=161b22" alt="Full Stack Builder" />
 </p>
 
 ![訪客人數](https://count.getloli.com/@jimmy-com-GG?name=jimmy-com-GG&theme=rule34&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto)
@@ -61,10 +61,10 @@ principle 模組化設計、可維護性、效能、自動化
 ## development
 
 <p>
-  <img src="https://img.shields.io/badge/Backend-Python%20%2F%20PHP-22c55e?style=for-the-badge&labelColor=020617" alt="後端開發" />
-  <img src="https://img.shields.io/badge/Frontend-HTML%20%2F%20CSS%20%2F%20JavaScript-38bdf8?style=for-the-badge&labelColor=020617" alt="前端開發" />
-  <img src="https://img.shields.io/badge/Automation-GitHub%20Actions%20%2F%20PowerShell-a78bfa?style=for-the-badge&labelColor=020617" alt="流程自動化" />
-  <img src="https://img.shields.io/badge/Storage-SQLite%20%2F%20Redis-f59e0b?style=for-the-badge&labelColor=020617" alt="資料庫與快取" />
+  <img src="https://img.shields.io/badge/Backend-Python%20%2F%20PHP-DC2626?style=for-the-badge&labelColor=161b22" alt="後端開發" />
+  <img src="https://img.shields.io/badge/Frontend-HTML%20%2F%20CSS%20%2F%20JavaScript-EF4444?style=for-the-badge&labelColor=161b22" alt="前端開發" />
+  <img src="https://img.shields.io/badge/Automation-GitHub%20Actions%20%2F%20PowerShell-B91C1C?style=for-the-badge&labelColor=161b22" alt="流程自動化" />
+  <img src="https://img.shields.io/badge/Storage-SQLite%20%2F%20Redis-F87171?style=for-the-badge&labelColor=161b22" alt="資料庫與快取" />
 </p>
 
 | 技術領域 | 開發內容 |
@@ -76,7 +76,18 @@ principle 模組化設計、可維護性、效能、自動化
 
 ---
 
-## github trace
+## GitHub 數據
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=jimmy-com-GG&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ef4444&icon_color=ef4444&text_color=e6edf3" alt="GitHub 公開活動統計" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/jimmy-com-GG?style=for-the-badge&label=FOLLOWERS&color=dc2626&labelColor=161b22" alt="GitHub 追蹤者" />
+  <img src="https://img.shields.io/github/stars/jimmy-com-GG/discord-guard?style=for-the-badge&label=DISCORD%20GUARD%20STARS&color=b91c1c&labelColor=161b22" alt="Discord Guard 星數" />
+</p>
+
+## 貢獻紀錄
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jimmy-com-GG/jimmy-com-GG/output/github-contribution-grid-snake-dark.svg" />
