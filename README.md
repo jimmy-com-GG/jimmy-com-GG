@@ -84,8 +84,10 @@ principle 模組化設計、可維護性、效能、自動化
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/jimmy-com-GG?style=for-the-badge&label=FOLLOWERS&color=dc2626&labelColor=161b22" alt="GitHub 追蹤者" />
-  <img src="https://img.shields.io/github/stars/jimmy-com-GG/discord-guard?style=for-the-badge&label=DISCORD%20GUARD%20STARS&color=b91c1c&labelColor=161b22" alt="Discord Guard 星數" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fjimmy-com-GG&query=%24.public_repos&label=PUBLIC%20REPOS&style=for-the-badge&color=b91c1c&labelColor=161b22" alt="公開倉庫數量" />
 </p>
+
+<sub>統計以公開資料為主，數據可能因快取延遲更新。</sub>
 
 ## 貢獻紀錄
 
