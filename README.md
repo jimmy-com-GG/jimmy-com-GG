@@ -87,6 +87,20 @@ principle 模組化設計、可維護性、效能、自動化
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fjimmy-com-GG&query=%24.public_repos&label=PUBLIC%20REPOS&style=for-the-badge&color=b91c1c&labelColor=161b22" alt="公開倉庫數量" />
 </p>
 
+### 連續貢獻
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=jimmy-com-GG&theme=dark&hide_border=true&background=0d1117&ring=ef4444&fire=ef4444&currStreakLabel=ef4444&card_width=360&timezone=Asia%2FTaipei" alt="GitHub 連續貢獻天數" />
+</p>
+
+### 程式語言
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jimmy-com-GG&layout=compact&card_width=300&langs_count=6&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=e6edf3" alt="公開倉庫程式語言統計" />
+</p>
+
+<sub>語言卡只統計公開倉庫；目前沒有可統計的公開程式語言。</sub>
+
 <sub>統計以公開資料為主，數據可能因快取延遲更新。</sub>
 
 ## 貢獻紀錄
