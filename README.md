@@ -79,7 +79,7 @@ principle 模組化設計、可維護性、效能、自動化
 ## GitHub 數據
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jimmy-com-GG&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ef4444&icon_color=ef4444&text_color=e6edf3" alt="GitHub 公開活動統計" />
+  <img src="https://github-readme-stats.vercel.app/api?username=jimmy-com-GG&show_icons=true&hide_rank=true&card_width=300&custom_title=GitHub%20Stats&line_height=28&hide_border=true&bg_color=0d1117&title_color=ef4444&icon_color=ef4444&text_color=e6edf3" alt="GitHub 公開活動統計" />
 </p>
 
 <p align="center">
