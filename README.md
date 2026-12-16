@@ -12,44 +12,6 @@
 
 ---
 
-## whoami
-
-```text
-name      Jimmy
-role      Full-stack Engineer / Automation Developer
-focus     Discord Bot, Web/App, Automation
-principle 模組化設計、可維護性、效能、自動化
-```
-
----
-
-## operator panel
-
-<table>
-  <tr>
-    <td width="50%">
-      <strong>Backend / Bot</strong><br />
-      Python、PHP、SQL、discord.py、SQLite、Redis、RapidOCR、ONNX Runtime
-    </td>
-    <td width="50%">
-      <strong>Frontend / Web</strong><br />
-      HTML、CSS、JavaScript、Dashboard UI、管理後台、響應式介面
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <strong>Engineering Quality</strong><br />
-      API 設計、模組化架構、資料庫設計、例外處理、自動化測試、效能調校
-    </td>
-    <td width="50%">
-      <strong>Ops / Automation</strong><br />
-      Git、GitHub Actions、PowerShell、Docker、Caddy、Cloudflare、systemd
-    </td>
-  </tr>
-</table>
-
----
-
 ## stack
 
 <p>
