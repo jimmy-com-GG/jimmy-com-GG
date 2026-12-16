@@ -96,7 +96,7 @@ principle 模組化設計、可維護性、效能、自動化
 ### 程式語言
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jimmy-com-GG&layout=compact&card_width=300&langs_count=6&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=e6edf3" alt="公開倉庫程式語言統計" />
+  <img src="https://raw.githubusercontent.com/jimmy-com-GG/jimmy-com-GG/main/assets/language-stats.svg" alt="程式語言統計" />
 </p>
 
 ## 貢獻紀錄
