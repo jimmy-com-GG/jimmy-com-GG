@@ -99,10 +99,6 @@ principle 模組化設計、可維護性、效能、自動化
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jimmy-com-GG&layout=compact&card_width=300&langs_count=6&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=e6edf3" alt="公開倉庫程式語言統計" />
 </p>
 
-<sub>語言卡只統計公開倉庫；目前沒有可統計的公開程式語言。</sub>
-
-<sub>統計以公開資料為主，數據可能因快取延遲更新。</sub>
-
 ## 貢獻紀錄
 
 <picture>
