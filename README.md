@@ -41,18 +41,18 @@
 ## GitHub 數據
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jimmy-com-GG&show_icons=true&hide_rank=true&card_width=300&custom_title=GitHub%20Stats&line_height=28&hide_border=true&bg_color=0d1117&title_color=ef4444&icon_color=ef4444&text_color=e6edf3" alt="GitHub 公開活動統計" />
+  <img src="https://github-readme-stats.vercel.app/api?username=jimmy-com-GG&show_icons=true&hide_rank=true&card_width=300&custom_title=GitHub%20%E6%95%B8%E6%93%9A&locale=zh-tw&line_height=28&hide_border=true&bg_color=0d1117&title_color=ef4444&icon_color=ef4444&text_color=e6edf3" alt="GitHub 公開活動統計" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/jimmy-com-GG?style=for-the-badge&label=FOLLOWERS&color=dc2626&labelColor=161b22" alt="GitHub 追蹤者" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fjimmy-com-GG&query=%24.public_repos&label=PUBLIC%20REPOS&style=for-the-badge&color=b91c1c&labelColor=161b22" alt="公開倉庫數量" />
+  <img src="https://img.shields.io/github/followers/jimmy-com-GG?style=for-the-badge&label=%E8%BF%BD%E8%B9%A4%E8%80%85&color=dc2626&labelColor=161b22" alt="GitHub 追蹤者" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fjimmy-com-GG&query=%24.public_repos&label=%E5%85%AC%E9%96%8B%E5%80%89%E5%BA%AB&style=for-the-badge&color=b91c1c&labelColor=161b22" alt="公開倉庫數量" />
 </p>
 
 ### 連續貢獻
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=jimmy-com-GG&theme=dark&hide_border=true&background=0d1117&ring=ef4444&fire=ef4444&currStreakLabel=ef4444&card_width=360&timezone=Asia%2FTaipei" alt="GitHub 連續貢獻天數" />
+  <img src="https://streak-stats.demolab.com/?user=jimmy-com-GG&theme=dark&hide_border=true&background=0d1117&ring=ef4444&fire=ef4444&currStreakLabel=ef4444&card_width=360&timezone=Asia%2FTaipei&locale=zh_Hant" alt="GitHub 連續貢獻天數" />
 </p>
 
 ### 程式語言
